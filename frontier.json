@@ -1,0 +1,12 @@
+{
+  "slug": "newark-audit",
+  "nodeId": "newark-audit",
+  "title": "Newark spending audit",
+  "shortLabel": "Newark audit",
+  "question": "Where does Newark's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-newark-audit",
+  "benchmarkToolsSha": null
+}
